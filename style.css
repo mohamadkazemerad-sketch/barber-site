@@ -1,0 +1,71 @@
+body{
+    margin:0;
+    font-family:tahoma;
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    padding:20px;
+    background:#111827;
+}
+
+header a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.services{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:12px;
+    width:200px;
+    text-align:center;
+}
+
+.booking{
+    text-align:center;
+    margin-top:50px;
+}
+
+input{
+    display:block;
+    margin:10px auto;
+    padding:10px;
+    width:200px;
+    border-radius:8px;
+    border:none;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    background:#38bdf8;
+    cursor:pointer;
+}
+
+.tg{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#229ED9;
+    padding:15px;
+    border-radius:50px;
+    color:white;
+    text-decoration:none;
+}
